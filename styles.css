@@ -858,3 +858,24 @@ html.high-contrast .site-header {
     grid-template-columns: 1fr;
   }
 }
+
+/* Share */
+.share-grid {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 2.5rem;
+}
+
+.share-grid > div {
+  flex: 1 1 20rem;
+}
+
+.share-qr {
+  width: min(100%, 280px);
+  height: auto;
+  margin-inline: auto;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+}
