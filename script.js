@@ -1,5 +1,5 @@
 (function () {
-  const EMAIL = "evasmourice2018@gmail.com";
+  const EMAIL = "evansmourice2018@gmail.com";
   const FOUNDATION_NAME = "Kina Disabled Kisumu Foundation";
 
   // Accessible display toggles (saved in localStorage when available)
