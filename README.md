@@ -3,7 +3,7 @@
 Static website for the **Kina Disabled Kisumu Foundation** (Kisumu, Kenya), hosted on GitHub Pages.
 
 - **Executive Director:** Evas Mourice Otieno
-- **Contact:** evasmourice2018@gmail.com
+- **Contact:** evansmourice2018@gmail.com
 - **Live site:** https://qualitylemons.github.io/kisumu/
 
 ## Structure
